@@ -1,0 +1,38 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(0, 0, 0, 0.87);
+  background-color: #2576ac;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.layout{
+  background-color: #ffffff;
+}
+.header{
+  background-color: #5caefa;
+}
+.hero { 
+  text-align: center;
+}
+.grid { 
+  display: grid; 
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 12px; 
+}
+.card {
+  background-color: rgb(225, 247, 190);
+  text-align: center;
+  padding: 16px; 
+  border: 1px solid #ddd; 
+  border-radius: 8px; 
+}
+.text{
+  text-align: center;
+}
